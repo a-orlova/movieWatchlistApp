@@ -1,0 +1,233 @@
+body {
+    background-color: #1C1C1C;
+    font-family: Inter, sans-serif;
+}
+
+.container {
+    background-color: white;
+    width: 550px;
+    min-height: 779px;
+    margin: 50px auto;
+    padding-bottom: 20px;
+}
+
+header {
+    position: relative;
+}
+
+.headers {
+    height: 208px;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                      url("images/header.png");
+    background-size: cover; 
+    background-position: 70% 24%;
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.headers h1 {
+    margin: 0;
+    padding: 0;
+    font-weight: 800;
+    font-size: 42px;
+}
+
+.headers a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+form {
+    position: absolute;
+    bottom: -19px;
+    transform: translateX(-50%);
+    z-index: 10;
+    left: 50%;
+    margin: 0 auto;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    width: 462px;
+    height: 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+
+}
+
+form button {
+    width: 120px;
+    height: 38px;
+    border: none;
+    border-left: 1px solid #D1D5DB;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    color: #374151;
+    background-color: #F9FAFB;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="search"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+
+    outline: none;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+.search-div {
+    color: #6B7280;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 8px;
+    padding: 0 12px;
+    cursor: text;   
+}
+
+.search-div input {
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+}
+
+main {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.fa-film {
+    font-size: 70px;
+}
+
+.fa-search {
+    color: #9CA3AF;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+i, h2 {
+    color: #DFDDDD;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.fa-circle-plus, .fa-circle-minus, h3 {
+    color: #363636;
+}
+
+.add-movie {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    margin-top: 0px;
+}
+
+/* полученные фильмы */
+
+.film {
+    display: flex;
+    margin: 20px 44px;
+    align-items: center;
+    gap: 20px;
+}
+
+.film img {
+    width: 99px;
+    height: auto;
+    border-radius: 3px;
+}
+
+.film-info {
+    text-align: left;
+    flex: 1;
+}
+
+.title-rate {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.movie-title {
+    font-weight: 500;
+    font-size: 18px;
+    color: black;
+}
+
+.fa-star {
+    color: #FEC654;
+    font-size: 12px;
+}
+
+.rate {
+    font-size: 12px;
+    font-weight: 400;
+    color: #111827;
+}
+
+.time-genre {
+    display: flex;
+    gap: 10px;
+    color: #111827;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.time-genre button {
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.time-genre button i {
+    margin-right: 3px;
+}
+
+.plot {
+    font-weight: 400;
+    font-size: 14px;
+    color: #6B7280;
+}
+
+hr {
+    margin: 0 44px;
+}
+
+.add-to-watchlist-btn, .remove-btn {
+    transition: 0.2s all ease;
+}
+
+.add-to-watchlist-btn:hover,
+.remove-btn:hover {
+    transition: 0.2s all ease;
+    transform: translateY(-2px);
+}
+
+.added {
+    transition: none;
+    transform: none;
+}
